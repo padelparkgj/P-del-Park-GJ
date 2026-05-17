@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode: white base with navy accents */
+    --background: 225 70% 97%;
+    --foreground: 225 60% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 225 60% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 60% 10%;
+    --primary: 88 100% 50%;
+    --primary-foreground: 225 60% 10%;
+    --secondary: 225 70% 93%;
+    --secondary-foreground: 225 60% 15%;
+    --muted: 225 50% 92%;
+    --muted-foreground: 225 30% 45%;
+    --accent: 88 100% 50%;
+    --accent-foreground: 225 60% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 225 40% 88%;
+    --input: 225 40% 88%;
+    --ring: 88 100% 50%;
+    --radius: 0.75rem;
+    --navy: 225 70% 18%;
+  }
+
+  .dark {
+    /* Dark mode: navy blue base */
+    --background: 225 70% 10%;
+    --foreground: 0 0% 95%;
+    --card: 225 65% 13%;
+    --card-foreground: 0 0% 95%;
+    --popover: 225 65% 13%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 88 100% 50%;
+    --primary-foreground: 225 60% 5%;
+    --secondary: 225 60% 17%;
+    --secondary-foreground: 0 0% 90%;
+    --muted: 225 55% 16%;
+    --muted-foreground: 225 20% 60%;
+    --accent: 225 55% 18%;
+    --accent-foreground: 0 0% 90%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 225 50% 20%;
+    --input: 225 50% 20%;
+    --ring: 88 100% 50%;
+    --navy: 225 70% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .brand-gradient {
+    background: linear-gradient(135deg, #84FF00 0%, #5acc00 100%);
+  }
+
+  .navy-gradient {
+    background: linear-gradient(180deg, #0D1B4B 0%, #162058 100%);
+  }
+
+  .hero-gradient {
+    background: linear-gradient(180deg, #0A1640 0%, #0D1B4B 50%, #0F2060 100%);
+  }
+
+  .glass {
+    backdrop-filter: blur(12px);
+    background: rgba(13, 27, 75, 0.7);
+    border: 1px solid rgba(132, 255, 0, 0.15);
+  }
+
+  .glass-light {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .green-glow {
+    box-shadow: 0 0 20px rgba(132, 255, 0, 0.35);
+  }
+
+  .green-glow-sm {
+    box-shadow: 0 0 10px rgba(132, 255, 0, 0.2);
+  }
+
+  .navy-card {
+    background: #162058;
+    border: 1px solid rgba(132, 255, 0, 0.1);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
